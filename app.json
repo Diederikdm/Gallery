@@ -1,0 +1,13 @@
+{
+  "expo": {
+    "name": "Diederik De Mezel Gallery",
+    "slug": "diederik-gallery",
+    "version": "1.0.0",
+    "ios": {
+      "bundleIdentifier": "com.diederikdemezel.gallery"
+    },
+    "android": {
+      "package": "com.diederikdemezel.gallery"
+    }
+  }
+}
